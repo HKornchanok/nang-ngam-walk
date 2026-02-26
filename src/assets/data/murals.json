@@ -1,0 +1,36 @@
+[
+  {
+    "id": "coffee-parliament-mural",
+    "name": { "th": "สภากาแฟ", "en": "Coffee Parliament" },
+    "description": {
+      "th": "จิตรกรรมฝาผนังบนตึกสภากาแฟ แสดงวิถีชีวิตการดื่มกาแฟของชาวสงขลา",
+      "en": "A wall mural on the Coffee Parliament building depicting the coffee-drinking culture of Songkhla people."
+    },
+    "artist": { "th": "ศิลปินท้องถิ่น", "en": "Local artist" },
+    "story": {
+      "th": "ภาพนี้สร้างขึ้นเพื่อรำลึกถึงวัฒนธรรมการนั่งดื่มกาแฟเล่าข่าวของชาวเมืองเก่าสงขลา",
+      "en": "This mural was created to commemorate the coffee-drinking and storytelling culture of Songkhla Old Town residents."
+    },
+    "coordinates": [100.5929, 7.1897],
+    "photos": [],
+    "year": 2018,
+    "tags": ["coffee", "culture", "restored"]
+  },
+  {
+    "id": "fishing-boat-mural",
+    "name": { "th": "เรือหาปลา", "en": "Fishing Boat" },
+    "description": {
+      "th": "ภาพเรือหาปลาขนาดใหญ่สะท้อนอาชีพประมงดั้งเดิมของชาวสงขลา",
+      "en": "A large fishing boat painting reflecting the traditional fishing livelihood of Songkhla people."
+    },
+    "artist": { "th": "ศิลปินท้องถิ่น", "en": "Local artist" },
+    "story": {
+      "th": "เรือหาปลาเป็นสัญลักษณ์ของวิถีชีวิตริมทะเลสาบสงขลา ภาพนี้เล่าเรื่องราวของชาวประมงที่ออกทะเลทุกเช้า",
+      "en": "The fishing boat symbolizes the lakeside lifestyle of Songkhla. This mural tells the story of fishermen heading out to sea every morning."
+    },
+    "coordinates": [100.5928, 7.1890],
+    "photos": [],
+    "year": 2019,
+    "tags": ["fishing", "sea", "tradition"]
+  }
+]

@@ -1,0 +1,91 @@
+{
+  "name": { "th": "เส้นทางอาหารนางงาม", "en": "Nang Ngam Food Trail" },
+  "description": {
+    "th": "เส้นทางชิมอาหารบนถนนนางงาม 5 จุด เดินชิมได้ภายใน 2 ชั่วโมง",
+    "en": "A 5-stop food trail along Nang Ngam Road, walkable in about 2 hours."
+  },
+  "estimatedTime": "2 hours",
+  "estimatedBudget": { "th": "200-400 บาท", "en": "200-400 THB" },
+  "stops": [
+    {
+      "id": "trail-1-pa-juab",
+      "name": { "th": "ป้าจวบเถ้าคั่ว", "en": "Pa Juab Roasted Coffee" },
+      "description": { "th": "เริ่มต้นเช้าด้วยกาแฟคั่วสดสูตรดั้งเดิม", "en": "Start your morning with fresh traditional roasted coffee." },
+      "dishName": { "th": "กาแฟคั่วสด", "en": "Fresh roasted coffee" },
+      "photo": "",
+      "price": "25-40 บาท",
+      "priceRange": "฿",
+      "recommendation": { "th": "สั่งกาแฟดำร้อน ได้กลิ่นหอมเต็มที่", "en": "Order hot black coffee for the full aroma experience." },
+      "rating": 4.5,
+      "mustTry": true,
+      "coordinates": [100.5929, 7.1898],
+      "openingHours": "06:00-16:00",
+      "order": 1,
+      "tags": ["coffee", "breakfast"]
+    },
+    {
+      "id": "trail-2-stew-rice",
+      "name": { "th": "ข้าวสตูเกียดฟั่ง", "en": "Kiad Fung Stew Rice" },
+      "description": { "th": "ข้าวสตูเนื้อนุ่มน้ำซุปเข้มข้น", "en": "Tender stew rice in rich broth." },
+      "dishName": { "th": "ข้าวสตู", "en": "Stew rice" },
+      "photo": "",
+      "price": "50-70 บาท",
+      "priceRange": "฿",
+      "recommendation": { "th": "สั่งเนื้อรวม ได้ครบทุกรส", "en": "Order mixed meat to taste everything." },
+      "rating": 4.7,
+      "mustTry": true,
+      "coordinates": [100.5931, 7.1899],
+      "openingHours": "08:00-14:00",
+      "order": 2,
+      "tags": ["stew", "rice", "lunch"]
+    },
+    {
+      "id": "trail-3-roti",
+      "name": { "th": "ร้านโรตีนางงาม", "en": "Nang Ngam Roti Shop" },
+      "description": { "th": "โรตีกรอบนอกนุ่มใน ราดน้ำแกง", "en": "Crispy outside, soft inside roti with curry." },
+      "dishName": { "th": "โรตีน้ำแกง", "en": "Roti with curry" },
+      "photo": "",
+      "price": "30-50 บาท",
+      "priceRange": "฿",
+      "recommendation": { "th": "ต้องสั่งโรตีกรอบ เป็นซิกเนเจอร์", "en": "Must order the crispy roti — it's their signature." },
+      "rating": 4.6,
+      "mustTry": true,
+      "coordinates": [100.5931, 7.1895],
+      "openingHours": "07:00-14:00",
+      "order": 3,
+      "tags": ["roti", "curry", "street-food"]
+    },
+    {
+      "id": "trail-4-hidden-noodle",
+      "name": { "th": "ก๋วยเตี๋ยวในรู", "en": "Hidden Alley Noodle Shop" },
+      "description": { "th": "ก๋วยเตี๋ยวซ่อนอยู่ในซอยลับ", "en": "Noodles hidden in a secret alley." },
+      "dishName": { "th": "ก๋วยเตี๋ยวน้ำใส", "en": "Clear broth noodles" },
+      "photo": "",
+      "price": "40-60 บาท",
+      "priceRange": "฿",
+      "recommendation": { "th": "สั่งเส้นเล็กน้ำใส เครื่องเต็ม", "en": "Order thin noodles in clear broth with all toppings." },
+      "rating": 4.4,
+      "mustTry": true,
+      "coordinates": [100.5927, 7.1894],
+      "openingHours": "09:00-15:00",
+      "order": 4,
+      "tags": ["noodles", "hidden-gem"]
+    },
+    {
+      "id": "trail-5-area36",
+      "name": { "th": "Area36 Songkhla", "en": "Area36 Songkhla" },
+      "description": { "th": "ปิดท้ายด้วยเครื่องดื่มบนรูฟท็อป ชมวิวเมืองเก่า", "en": "End with rooftop drinks overlooking the old town." },
+      "dishName": { "th": "ค็อกเทลท้องถิ่น", "en": "Local cocktail" },
+      "photo": "",
+      "price": "120-200 บาท",
+      "priceRange": "฿฿",
+      "recommendation": { "th": "ลองค็อกเทลสงขลา สูตรพิเศษ", "en": "Try the Songkhla cocktail — their special recipe." },
+      "rating": 4.3,
+      "mustTry": false,
+      "coordinates": [100.5930, 7.1892],
+      "openingHours": "16:00-23:00",
+      "order": 5,
+      "tags": ["drinks", "rooftop", "evening"]
+    }
+  ]
+}

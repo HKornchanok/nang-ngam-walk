@@ -1,0 +1,142 @@
+[
+  {
+    "id": "city-pillar-shrine",
+    "name": { "th": "ศาลเจ้าพ่อหลักเมือง", "en": "City Pillar Shrine" },
+    "description": {
+      "th": "ศาลเจ้าพ่อหลักเมืองสงขลา สถานที่ศักดิ์สิทธิ์คู่บ้านคู่เมืองสงขลา ตั้งอยู่บนถนนนางงาม",
+      "en": "The City Pillar Shrine of Songkhla, a sacred landmark and spiritual heart of Songkhla Old Town on Nang Ngam Road."
+    },
+    "category": "temple",
+    "coordinates": [100.5930, 7.1900],
+    "photos": [],
+    "streetViewHeading": 180,
+    "tags": ["temple", "history", "sacred"]
+  },
+  {
+    "id": "red-building",
+    "name": { "th": "ตึกแดง", "en": "The Red Building" },
+    "description": {
+      "th": "ตึกแดงริมน้ำ อาคารเก่าสไตล์ชิโน-โปรตุกีส สถาปัตยกรรมอันเป็นเอกลักษณ์ของเมืองเก่าสงขลา",
+      "en": "The Red Building by the river, a Sino-Portuguese style heritage building, an iconic landmark of Songkhla Old Town."
+    },
+    "category": "history",
+    "coordinates": [100.5932, 7.1903],
+    "photos": [],
+    "streetViewHeading": 90,
+    "tags": ["history", "architecture", "sino-portuguese"]
+  },
+  {
+    "id": "coffee-parliament-mural",
+    "name": { "th": "สภากาแฟ mural", "en": "Coffee Parliament Mural" },
+    "description": {
+      "th": "ภาพจิตรกรรมบนผนังสภากาแฟ หนึ่งในผลงาน street art ที่โดดเด่นที่สุดบนถนนนางงาม",
+      "en": "A striking mural on the Coffee Parliament wall, one of the most prominent street art pieces on Nang Ngam Road."
+    },
+    "category": "art",
+    "coordinates": [100.5929, 7.1897],
+    "photos": [],
+    "streetViewHeading": 270,
+    "tags": ["art", "mural", "street-art"]
+  },
+  {
+    "id": "roti-nang-ngam",
+    "name": { "th": "ร้านโรตีนางงาม", "en": "Nang Ngam Roti Shop" },
+    "description": {
+      "th": "ร้านโรตีชื่อดังของถนนนางงาม เปิดมานานหลายสิบปี โรตีกรอบนอกนุ่มใน",
+      "en": "The famous roti shop of Nang Ngam Road, serving crispy-outside, soft-inside roti for decades."
+    },
+    "category": "food",
+    "coordinates": [100.5931, 7.1895],
+    "photos": [],
+    "openingHours": "07:00-14:00",
+    "priceRange": "฿",
+    "mustTry": true,
+    "tags": ["food", "roti", "street-food", "must-try"]
+  },
+  {
+    "id": "raan-2459",
+    "name": { "th": "ร้าน 2459", "en": "Restaurant 2459" },
+    "description": {
+      "th": "ร้านอาหารท้องถิ่นบนถนนยะหริ่ง อาหารพื้นเมืองสงขลารสชาติดั้งเดิม",
+      "en": "A local restaurant on Yahring Road serving traditional Songkhla cuisine with authentic flavors."
+    },
+    "category": "food",
+    "coordinates": [100.5928, 7.1893],
+    "photos": [],
+    "openingHours": "10:00-21:00",
+    "priceRange": "฿฿",
+    "tags": ["food", "restaurant", "local-cuisine"]
+  },
+  {
+    "id": "area36",
+    "name": { "th": "Area36 Songkhla", "en": "Area36 Songkhla" },
+    "description": {
+      "th": "คอมมูนิตี้สเปซและรูฟท็อปบาร์ จุดนัดพบของคนรุ่นใหม่ในย่านเมืองเก่า",
+      "en": "A community space and rooftop bar, a meeting point for the new generation in Songkhla Old Town."
+    },
+    "category": "cafe",
+    "coordinates": [100.5930, 7.1892],
+    "photos": [],
+    "openingHours": "16:00-23:00",
+    "priceRange": "฿฿",
+    "tags": ["cafe", "bar", "community", "rooftop"]
+  },
+  {
+    "id": "pa-juab-coffee",
+    "name": { "th": "ป้าจวบเถ้าคั่ว", "en": "Pa Juab Roasted Coffee" },
+    "description": {
+      "th": "ร้านคั่วกาแฟเก่าแก่ที่สุดบนถนนนางงาม กลิ่นกาแฟหอมอบอวลทั้งซอย",
+      "en": "The oldest coffee roasting shop on Nang Ngam Road, filling the alley with the aroma of fresh-roasted beans."
+    },
+    "category": "cafe",
+    "coordinates": [100.5929, 7.1898],
+    "photos": [],
+    "openingHours": "06:00-16:00",
+    "priceRange": "฿",
+    "mustTry": true,
+    "tags": ["coffee", "cafe", "traditional", "must-try"]
+  },
+  {
+    "id": "stew-rice-kiad-fung",
+    "name": { "th": "ข้าวสตูเกียดฟั่ง", "en": "Kiad Fung Stew Rice" },
+    "description": {
+      "th": "ข้าวสตูสูตรเด็ด เมนูขึ้นชื่อของย่านเมืองเก่าสงขลา เนื้อนุ่มน้ำซุปเข้มข้น",
+      "en": "Signature stew rice with tender meat in rich broth, a renowned dish of Songkhla Old Town."
+    },
+    "category": "food",
+    "coordinates": [100.5931, 7.1899],
+    "photos": [],
+    "openingHours": "08:00-14:00",
+    "priceRange": "฿",
+    "mustTry": true,
+    "tags": ["food", "stew", "rice", "signature-dish", "must-try"]
+  },
+  {
+    "id": "hidden-noodle-alley",
+    "name": { "th": "ก๋วยเตี๋ยวในรู", "en": "Hidden Alley Noodle Shop" },
+    "description": {
+      "th": "ร้านก๋วยเตี๋ยวซ่อนอยู่ในซอยเล็กๆ ต้องรู้จึงจะหาเจอ เส้นเหนียวนุ่ม น้ำซุปกลมกล่อม",
+      "en": "A noodle shop hidden in a tiny alley — you have to know about it to find it. Tender noodles in perfectly balanced broth."
+    },
+    "category": "food",
+    "coordinates": [100.5927, 7.1894],
+    "photos": [],
+    "openingHours": "09:00-15:00",
+    "priceRange": "฿",
+    "mustTry": true,
+    "tags": ["food", "noodles", "hidden-gem", "must-try"]
+  },
+  {
+    "id": "fishing-boat-mural",
+    "name": { "th": "เรือหาปลา mural", "en": "Fishing Boat Mural" },
+    "description": {
+      "th": "ภาพเรือหาปลาขนาดใหญ่บนผนังตึก สะท้อนวิถีชีวิตชาวประมงสงขลา",
+      "en": "A large fishing boat mural on a building wall, reflecting the fisherman's way of life in Songkhla."
+    },
+    "category": "art",
+    "coordinates": [100.5928, 7.1890],
+    "photos": [],
+    "streetViewHeading": 0,
+    "tags": ["art", "mural", "street-art", "fishing"]
+  }
+]

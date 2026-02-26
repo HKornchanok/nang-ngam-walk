@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [100.5928, 7.1905],
+          [100.5929, 7.1902],
+          [100.5929, 7.1900],
+          [100.5930, 7.1898],
+          [100.5930, 7.1896],
+          [100.5931, 7.1894],
+          [100.5931, 7.1892],
+          [100.5932, 7.1890],
+          [100.5932, 7.1888]
+        ]
+      },
+      "properties": {
+        "name": "Nang Ngam Road Walking Route",
+        "nameTh": "เส้นทางเดินถนนนางงาม",
+        "distance": 300,
+        "unit": "meters"
+      }
+    }
+  ]
+}

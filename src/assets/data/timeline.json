@@ -1,0 +1,62 @@
+[
+  {
+    "id": "nine-rooms",
+    "year": 2378,
+    "yearCE": 1835,
+    "title": { "th": "ถนนเก้าห้อง", "en": "Nine Rooms Road" },
+    "description": {
+      "th": "ถนนเริ่มก่อตัวขึ้นจากตึกแถว 9 ห้อง จึงได้ชื่อว่า 'ถนนเก้าห้อง'",
+      "en": "The road formed around 9 shophouses, earning the name 'Nine Rooms Road'."
+    },
+    "era": "early",
+    "tags": ["origin", "naming"]
+  },
+  {
+    "id": "sino-portuguese-era",
+    "year": 2430,
+    "yearCE": 1887,
+    "title": { "th": "ยุคชิโน-โปรตุกีส", "en": "Sino-Portuguese Era" },
+    "description": {
+      "th": "อาคารสไตล์ชิโน-โปรตุกีสเริ่มผุดขึ้นตามแนวถนน จากอิทธิพลการค้ากับจีนและยุโรป",
+      "en": "Sino-Portuguese style buildings began appearing along the road, influenced by Chinese and European trade."
+    },
+    "era": "colonial",
+    "tags": ["architecture", "trade"]
+  },
+  {
+    "id": "renamed-nang-ngam",
+    "year": 2478,
+    "yearCE": 1935,
+    "title": { "th": "เปลี่ยนชื่อเป็น 'ถนนนางงาม'", "en": "Renamed to 'Nang Ngam Road'" },
+    "description": {
+      "th": "เปลี่ยนชื่อจาก 'ถนนเก้าห้อง' เป็น 'ถนนนางงาม' ตามชื่อนางสาวสงขลาคนแรก",
+      "en": "Renamed from 'Nine Rooms Road' to 'Nang Ngam Road' after the first Miss Songkhla beauty queen."
+    },
+    "era": "colonial",
+    "tags": ["naming", "culture", "beauty-queen"]
+  },
+  {
+    "id": "commercial-peak",
+    "year": 2500,
+    "yearCE": 1957,
+    "title": { "th": "ยุคเฟื่องฟูทางการค้า", "en": "Commercial Peak Era" },
+    "description": {
+      "th": "ถนนนางงามกลายเป็นย่านการค้าสำคัญ มีร้านค้า ร้านกาแฟ และตลาดคึกคัก",
+      "en": "Nang Ngam Road became a major commercial district with bustling shops, coffee houses, and markets."
+    },
+    "era": "modern",
+    "tags": ["commerce", "prosperity"]
+  },
+  {
+    "id": "revival",
+    "year": 2558,
+    "yearCE": 2015,
+    "title": { "th": "ยุคฟื้นฟูเมืองเก่า", "en": "Old Town Revival" },
+    "description": {
+      "th": "โครงการฟื้นฟูเมืองเก่าสงขลาเริ่มต้น street art ปรากฏบนผนังตึก คาเฟ่และร้านใหม่เปิดตัว",
+      "en": "Songkhla Old Town revival project began. Street art appeared on building walls, new cafes and shops opened."
+    },
+    "era": "revival",
+    "tags": ["revival", "street-art", "tourism"]
+  }
+]
